@@ -8,8 +8,6 @@ pre: " <b> 1.8. </b> "
 
 **Thời gian:** 21/09/2026 - 26/09/2026
 
-> ⚠️ Bản nháp, cần xác nhận lại nội dung và ngày.
-
 **Chương trình:** First Cloud AI Journey (FCAJ)
 
 ### Mục tiêu tuần 8:

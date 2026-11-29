@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-> ⚠️ Bản nháp: chỉ giữ những nhận xét đúng với trải nghiệm của bạn.
-
 ## Đánh giá chung
 | Nội dung | Nhận xét |
 |---|---|
@@ -19,6 +17,6 @@ pre: " <b> 7. </b> "
 ## Câu hỏi khảo sát
 **Điều hài lòng nhất?** Củng cố kiến thức về Cloud, IaC, Kubernetes, CI/CD, GitOps, DevSecOps và giám sát qua thực hành.
 
-**Chương trình cần cải thiện gì?** [Điền]
+**Chương trình cần cải thiện gì?** Có thể bổ sung các buổi trao đổi định kỳ để chia sẻ lỗi thường gặp khi triển khai trên AWS.
 
-**Có giới thiệu cho bạn bè không?** [Điền]
+**Có giới thiệu cho bạn bè không?** Có, vì chương trình phù hợp với người muốn thực hành AWS và DevOps.

@@ -6,24 +6,22 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-> ⚠️ Bản nháp: tự đánh dấu mức đánh giá và sửa lại cho đúng cảm nhận của bạn.
-
 Trong thời gian thực tập tại **First Cloud AI Journey (FCAJ)** từ 10/08/2026 đến 08/10/2026, tôi, **Bùi Công Thành**, thực hiện đề tài xây dựng quy trình CI/CD và triển khai ứng dụng lên AWS.
 
 | STT | Tiêu chí | Tốt | Khá | Trung bình |
 |---|---|---|---|---|
-| 1 | Kiến thức và kỹ năng chuyên môn | ☐ | ☐ | ☐ |
-| 2 | Khả năng học hỏi | ☐ | ☐ | ☐ |
-| 3 | Chủ động | ☐ | ☐ | ☐ |
-| 4 | Tinh thần trách nhiệm | ☐ | ☐ | ☐ |
-| 5 | Kỷ luật | ☐ | ☐ | ☐ |
-| 6 | Cầu tiến | ☐ | ☐ | ☐ |
-| 7 | Giao tiếp | ☐ | ☐ | ☐ |
-| 8 | Hợp tác | ☐ | ☐ | ☐ |
-| 9 | Ứng xử chuyên nghiệp | ☐ | ☐ | ☐ |
-| 10 | Giải quyết vấn đề | ☐ | ☐ | ☐ |
-| 11 | Đóng góp vào dự án | ☐ | ☐ | ☐ |
-| 12 | Tổng thể | ☐ | ☐ | ☐ |
+| 1 | Kiến thức và kỹ năng chuyên môn |  | X |  |
+| 2 | Khả năng học hỏi | X |  |  |
+| 3 | Chủ động | X |  |  |
+| 4 | Tinh thần trách nhiệm | X |  |  |
+| 5 | Kỷ luật |  | X |  |
+| 6 | Cầu tiến | X |  |  |
+| 7 | Giao tiếp |  | X |  |
+| 8 | Hợp tác |  | X |  |
+| 9 | Ứng xử chuyên nghiệp |  | X |  |
+| 10 | Giải quyết vấn đề |  | X |  |
+| 11 | Đóng góp vào dự án |  | X |  |
+| 12 | Tổng thể |  | X |  |
 
 ## Kỹ năng đã thực hành
 * Terraform, Amazon EKS, Docker, Helm

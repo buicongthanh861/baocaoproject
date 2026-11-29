@@ -12,8 +12,7 @@ chapter: false
 | | |
 |---|---|
 | **Họ và tên** | Bùi Công Thành |
-| **Số điện thoại** | [Điền] |
-| **Email** | [Điền] |
+| **Email** | buicongthanh8888@gmail.com |
 | **Trường** | Học viện Nông nghiệp Việt Nam |
 | **Ngành** | Công nghệ thông tin |
 | **Khóa** | K67 |
@@ -37,7 +36,7 @@ Báo cáo ghi lại quá trình thực tập của **Bùi Công Thành** tại c
 1. [Nhật ký công việc](1-worklog/)
 2. [Bản đề xuất](2-proposal/)
 3. [Các bài viết đã đăng](3-blogsposted/)
-4. [Sự kiện đã tham gia](4-eventparticipated/)
+4. [Sự kiện FCAJ](4-eventparticipated/)
 5. [Bài thực hành](5-workshop/)
 6. [Tự đánh giá](6-self-evaluation/)
 7. [Chia sẻ, đóng góp ý kiến](7-feedback/)

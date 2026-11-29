@@ -1,32 +1,22 @@
 ---
-title: "Sự kiện 1"
+title: "FCAJ Community Day Hà Nội 2026"
 date: 2026-10-08
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-> ⚠️ Chỉ điền sự kiện bạn thực sự tham gia. Nếu không có, xóa trang này.
-
 | Mục | Thông tin |
 |---|---|
-| Tên sự kiện | [Điền] |
-| Thời gian | [Điền] |
-| Địa điểm | [Điền] |
-| Đơn vị tổ chức | [Điền] |
-| Vai trò | [Điền] |
+| Thời gian | 28/03/2026, 09:00 - 12:00 |
+| Địa điểm | Grand Terra, 36 Cát Linh, Đống Đa, Hà Nội |
+| Đơn vị tổ chức | AWS First Cloud AI Journey (FCAJ) |
 
-## Mục đích sự kiện
-* [Điền]
-
-## Nội dung chính
-* [Điền]
-
-## Bài học rút ra
-* [Điền]
-
-## Áp dụng vào dự án
-* [Điền]
-
-## Hình ảnh
-[Thêm ảnh]
+## Chủ đề nổi bật
+| Chủ đề | Nội dung |
+|---|---|
+| Data và AI Platform | Hiện đại hóa nền tảng dữ liệu và AI |
+| AWS Landing Zone | Quản lý môi trường nhiều tài khoản |
+| Cloud Security | Kiến thức bảo mật hệ thống |
+| Amazon SageMaker | Machine Learning trên AWS |
+| Amazon Kinesis | Xử lý dữ liệu streaming thời gian thực |
