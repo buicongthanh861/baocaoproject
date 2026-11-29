@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 5.1. </b> "
 ---
 
-# 5.1. Tổng quan & chuẩn bị
-
 | Yêu cầu | Ghi chú |
 |---|---|
 | Tài khoản AWS | Quyền tạo VPC, EKS, IAM, EC2, EBS, ECR |

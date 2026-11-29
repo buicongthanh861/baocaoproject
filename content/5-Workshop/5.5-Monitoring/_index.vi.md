@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 5.5. </b> "
 ---
 
-# 5.5. Giám sát & cảnh báo
-
 `kube-prometheus-stack` được Terraform cài vào namespace `monitoring`.
 
 ```bash
@@ -29,3 +27,9 @@ kubectl apply -f monitor/alertmanager-config.yaml
 | PodOOMKilled | Container bị OOMKilled | critical |
 
 Alertmanager gửi email qua Gmail SMTP (port 587, TLS), dùng App Password.
+
+## Kiểm tra cảnh báo
+
+![Email cảnh báo thử TestFinal từ Alertmanager](/images/project/alert-email.png)
+
+*Email cảnh báo thử TestFinal từ Alertmanager*

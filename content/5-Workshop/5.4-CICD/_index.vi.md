@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 5.4. </b> "
 ---
 
-# 5.4. Pipeline CI/CD với GitHub Actions
-
 File: `.github/workflows/qa-cicd.yaml`. Kích hoạt khi push nhánh `qa` có thay đổi ở `client/**`, `server/**` hoặc file workflow.
 
 {{<mermaid>}}
@@ -38,3 +36,13 @@ yq e -i ".image.tag = \"${GITHUB_SHA}\"" ./k8s/backend/values.yaml
 ```
 
 > Hiện trạng: các bước quét không chặn pipeline; package chưa có script lint/test; job SonarCloud đang bị comment.
+
+## Kết quả chạy pipeline
+
+![Pipeline qa-cicd.yaml chạy thành công](/images/project/pipeline.png)
+
+*Pipeline qa-cicd.yaml chạy thành công*
+
+![Các job GitLeaks, Trivy, Checkov trong pipeline](/images/project/pipeline-security.png)
+
+*Các job GitLeaks, Trivy, Checkov trong pipeline*

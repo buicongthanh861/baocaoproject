@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 5.2. </b> "
 ---
 
-# 5.2. Tạo hạ tầng AWS bằng Terraform
-
 | Lớp | File | Tài nguyên |
 |---|---|---|
 | Networking | `vpc.tf`, `subnets.tf`, `igw.tf`, `nat.tf`, `routes.tf` | VPC `10.0.0.0/16`, 2 public + 2 private subnet trên 2 AZ |

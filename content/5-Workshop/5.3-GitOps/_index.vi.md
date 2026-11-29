@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 5.3. </b> "
 ---
 
-# 5.3. Kết nối cluster & triển khai bằng Argo CD
-
 ```bash
 # from the repository root
 ./scripts/connect.sh
@@ -33,3 +31,13 @@ Argo CD theo dõi nhánh `master`, bật auto sync, prune và self-heal.
 ```
 
 > HPA theo CPU cần Metrics Server; mã Terraform hiện tại không khai báo thành phần này.
+
+## Kết quả trên Argo CD
+
+![Các ứng dụng backend, database ở trạng thái Healthy / Synced](/images/project/argocd-apps.png)
+
+*Các ứng dụng backend, database ở trạng thái Healthy / Synced*
+
+![Cây resource của frontend-app (Synced, đang Progressing)](/images/project/argocd-tree.png)
+
+*Cây resource của frontend-app (Synced, đang Progressing)*

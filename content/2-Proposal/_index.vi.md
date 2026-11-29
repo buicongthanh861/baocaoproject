@@ -12,6 +12,9 @@ pre: " <b> 2. </b> "
 ### 1. Tóm tắt
 Ứng dụng quản lý người dùng 3 tầng (React – Node.js/Express – MySQL), hạ tầng tạo bằng Terraform, CI/CD bằng GitHub Actions, triển khai GitOps bằng Argo CD, giám sát bằng Prometheus/Alertmanager.
 
+### Mục đích
+Thiết kế, xây dựng và đánh giá quy trình CI/CD cho ứng dụng ba lớp trên Amazon EKS: tự động hóa cấp phát hạ tầng, đóng gói, phát hành và giám sát, tăng tính nhất quán, khả năng tái lập và an toàn.
+
 ### 2. Vấn đề và giải pháp
 | Vấn đề | Giải pháp |
 |---|---|
@@ -24,21 +27,21 @@ pre: " <b> 2. </b> "
 ### 3. Kiến trúc
 {{<mermaid>}}
 graph TB
-  Dev[Developer] -->|push qa| GHA[GitHub Actions]
-  GHA -->|image tag = commit SHA| ECR[Amazon ECR]
-  GHA -->|yq update values.yaml| IaC[IaC repo - master]
+  Dev[Lập trình viên] -->|push nhánh qa| GHA[GitHub Actions]
+  GHA -->|tag image = commit SHA| ECR[Amazon ECR]
+  GHA -->|yq cập nhật values.yaml| IaC[Repo IaC - master]
   IaC --> Argo[Argo CD]
   subgraph EKS[Amazon EKS - staging-demo-eks]
     Argo --> FE[Frontend]
     Argo --> BE[Backend]
     Argo --> DB[(MySQL StatefulSet)]
-    User[User] --> NG[NGINX Ingress]
+    User[Người dùng] --> NG[NGINX Ingress]
     NG --> FE
     NG -->|/api| BE
     BE --> DB
     Mon[Prometheus + Alertmanager] -.-> Mail[Gmail]
   end
-  ECR -.pull image.-> EKS
+  ECR -.kéo image.-> EKS
 {{</mermaid>}}
 
 | Repository | Vai trò |

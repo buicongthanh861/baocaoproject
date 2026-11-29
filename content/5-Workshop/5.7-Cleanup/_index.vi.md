@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 5.7. </b> "
 ---
 
-# 5.7. Dọn dẹp tài nguyên
-
 ```bash
 # 1. remove the apps (and the database PVC) first
 kubectl delete -f argocd/applications/

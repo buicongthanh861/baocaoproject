@@ -1,5 +1,5 @@
 ---
-title: "Workshop"
+title: "Bài thực hành"
 date: 2026-11-29
 weight: 5
 chapter: false
@@ -8,7 +8,7 @@ pre: " <b> 5. </b> "
 
 # Triển khai 3-Tier User Platform trên Amazon EKS
 
-| Source | Link |
+| Mã nguồn | Liên kết |
 |---|---|
 | CI/CD | [https://github.com/buicongthanh861/3-tier-user-platform/tree/qa](https://github.com/buicongthanh861/3-tier-user-platform/tree/qa) |
 | IaC | [https://github.com/buicongthanh861/3-tier-user-platform-iac](https://github.com/buicongthanh861/3-tier-user-platform-iac) |
