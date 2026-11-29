@@ -8,4 +8,4 @@ pre: " <b> 4. </b> "
 
 | STT | Sự kiện | Thời gian | Địa điểm |
 |---|---|---|---|
-| 1 | [FCAJ Community Day Hà Nội 2026](4.1-event1/) | 28/03/2026 | Grand Terra, 36 Cát Linh, Hà Nội |
+| 1 | [Prove It – Agentic Cloud Investigation Series](4.1-event1/) | 05/09/2026, 12/09/2026 và 19/09/2026 | Grand Terra, tầng 7, 36 Cát Linh, Hà Nội |

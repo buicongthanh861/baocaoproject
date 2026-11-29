@@ -1,3 +1,4 @@
+
 ---
 title: "Nhật ký công việc"
 date: 2026-08-10
@@ -25,3 +26,7 @@ pre: " <b> 1. </b> "
 **Tuần 9:** [Tổng hợp hạn chế và hướng phát triển](1.9-week9/)
 
 **Tuần 10:** [Hoàn thiện ứng dụng và báo cáo](1.10-week10/)
+
+**Tuần 11:** [Hoàn thiện và kiểm thử dự án AWS EKS](1.11-week11/)
+
+**Tuần 12:** [Tổng kết dự án và hoàn thiện báo cáo thực tập](1.12-week12/)
