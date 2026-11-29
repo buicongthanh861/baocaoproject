@@ -20,7 +20,7 @@ chapter: false
 | **Giảng viên hướng dẫn** | Nguyễn Thị Thảo |
 | **Đơn vị thực tập** | First Cloud AI Journey (FCAJ) |
 | **Địa chỉ thực tập** | 36 Cát Linh, Ô Chợ Dừa, Hà Nội |
-| **Thời gian thực tập** | [Điền] |
+| **Thời gian thực tập** | 10/08/2026 - 08/10/2026 |
 
 ### Đề tài
 

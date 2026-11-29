@@ -20,7 +20,7 @@ chapter: false
 | **School supervisor** | Nguyễn Thị Thảo |
 | **Internship program** | First Cloud AI Journey (FCAJ) |
 | **Internship address** | 36 Cát Linh, Ô Chợ Dừa, Hà Nội |
-| **Internship period** | [Fill in] |
+| **Internship period** | 10/08/2026 - 08/10/2026 |
 
 ### Topic
 
